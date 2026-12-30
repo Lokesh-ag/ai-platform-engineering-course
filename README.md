@@ -24,6 +24,8 @@ New days every **Thursday and Sunday**.
 | Day | Topic | Video | Folder |
 |---|---|---|---|
 | 1 | Your own AI, on your own computer | coming Sun 3 Jan | [Day-01](Day-01-Your-Own-AI/) |
+| 2 | How an AI reads and writes (tokens) | coming Thu 7 Jan | [Day-02](Day-02-How-AI-Reads/) |
+| 3 | Why your AI forgets you (context window) | coming Sun 10 Jan | [Day-03](Day-03-Why-AI-Forgets/) |
 
 | Days | What you learn |
 |---|---|
